@@ -47,11 +47,11 @@ complete a lexical decision task on the target word, enabling reaction-time meas
 
 ## Other versions and results
 
-Results from all six studies, including the version in this repository, are on the [results page](docs/results.md).
+Results from all five studies, including the version in this repository (Study 5), are on the [results page](docs/results.md).
 
-Study 1 used an interpretation task, in which participants judged both words as good or bad descriptions of the picture. The figure below compares one trial from Study 1, from Study 2 (a June 2023 version of the task), and from the task in this repository. Both earlier studies showed the picture again before the second word. Study 2 asked for a lexical decision on both words and gave participants up to 1.5 s for each word. The task here asks whether the first word is a good or bad description and whether the second word is a real word or a nonword, and goes straight from the first word to the second word.
+Study 1 used an interpretation task, in which participants judged both words as good or bad descriptions of the picture. The figure below compares one trial from Study 1, from Study 2 (a June 2023 version of the task), and from the task in this repository (Study 5). Both earlier studies showed the picture again before the second word. Study 2 asked for a lexical decision on both words and gave participants up to 1.5 s for each word. The task here asks whether the first word is a good or bad description and whether the second word is a real word or a nonword, and goes straight from the first word to the second word.
 
-![One trial from each study: Study 1 shows a fixation cross, a picture, a first word, the picture again, and a second word, with both words judged as good or bad descriptions; Study 2 has the same sequence with a real word or nonword judgment for both words; the task in this repository skips the second picture, asks for a good or bad judgment on the first word and a real word or nonword judgment on the second word](docs/task_comparison.png)
+![One trial from each study: Study 1 shows a fixation cross, a picture, a first word, the picture again, and a second word, with both words judged as good or bad descriptions; Study 2 has the same sequence with a real word or nonword judgment for both words; Study 5, the task in this repository, skips the second picture, asks for a good or bad judgment on the first word and a real word or nonword judgment on the second word](docs/task_comparison.png)
 
 The recording below shows the Study 1 task as participants saw the task during practice, with key reminders under each word. The reminders did not appear in the main task. A highlight added to the recording marks the correct answer for each word, and the task itself did not highlight any keys. A [video version](docs/study1_task_recording.mp4) is also available.
 
