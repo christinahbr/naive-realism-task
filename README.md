@@ -45,25 +45,17 @@ Critically, the 2024 version manipulates whether the image meaningfully integrat
 whether successful integration of a scene and construal amplifies facilitation of congruent interpretations and inhibition of competing ones. Participants 
 complete a lexical decision task on the target word, enabling reaction-time measures of facilitation and inhibition. By crossing relevance (integration present  vs. absent) with congruence (congruent vs. competitive), the study isolates how initial construal formation shapes downstream processing of alternative interpretations. The code in this repository implements the 2024 version.
 
-## Results from an earlier version
+## Earlier versions and results
 
-An earlier version of this task was run online with UCLA undergraduates in June 2023, and 86 participants were included in the analysis. Each participant completed 144 trials. In that version, participants judged whether each of the two words was a real word or a nonword, and the picture appeared again before the second word. In the trials analyzed here, the first word described one of two interpretations of the scene, and the second word was a word with the same interpretation as the first word, a word for the alternative interpretation, or an unrelated word.
+Results from all six studies, including the version in this repository, are on the [results page](docs/results.md).
 
-![Reaction time to the second word was fastest for words with the same interpretation as the first word and slowest for words with the alternative interpretation, with unrelated words in between](docs/results_earlier_version.png)
-
-Compared with unrelated words, participants recognized words with the same interpretation 15 ms faster (b = −15.2 ms, SE = 6.7, p = .023) and words with the alternative interpretation 18 ms slower (b = 18.2 ms, SE = 6.7, p = .007). The estimates come from a linear mixed model of reaction time to the second word with a random intercept for each participant, fit to 3,999 trials, and adding a naive realism composite as a covariate leaves both estimates unchanged. Points in the figure show the model's estimated reaction times with 95% confidence intervals. The intervals include differences between participants, while the tests compare conditions within participants, so the intervals overlap even where the differences are significant (* p < .05, ** p < .01).
-
-Results from all six studies, including the later versions, are on the [results page](docs/results.md).
-
-Study 1 used an interpretation task, in which participants judged both words as good or bad descriptions of the picture. The figure below compares one trial from Study 1, from Study 2 (the earlier version above), and from the task in this repository. Both earlier studies showed the picture again before the second word. Study 2 asked for a lexical decision on both words and gave participants up to 1.5 s for each word. The task here asks whether the first word is a good or bad description and whether the second word is a real word or a nonword, and goes straight from the first word to the second word.
+Study 1 used an interpretation task, in which participants judged both words as good or bad descriptions of the picture. The figure below compares one trial from Study 1, from Study 2 (a June 2023 version of the task), and from the task in this repository. Both earlier studies showed the picture again before the second word. Study 2 asked for a lexical decision on both words and gave participants up to 1.5 s for each word. The task here asks whether the first word is a good or bad description and whether the second word is a real word or a nonword, and goes straight from the first word to the second word.
 
 ![One trial from each study: Study 1 shows a fixation cross, a picture, a first word, the picture again, and a second word, with both words judged as good or bad descriptions; Study 2 has the same sequence with a real word or nonword judgment for both words; the task in this repository skips the second picture, asks for a good or bad judgment on the first word and a real word or nonword judgment on the second word](docs/task_comparison.png)
 
-The recording below shows the Study 1 task as participants saw the task during practice, with key reminders under each word. The reminders did not appear in the main task. A [video version](docs/study1_task_recording.mp4) is also available.
+The recording below shows the Study 1 task as participants saw the task during practice, with key reminders under each word. The reminders did not appear in the main task. A highlight added to the recording marks the correct answer for each word, and the task itself did not highlight any keys. A [video version](docs/study1_task_recording.mp4) is also available.
 
 ![Screen recording of the Study 1 interpretation task, showing a fixation cross, a picture, and a word with reminders for the A and L keys](docs/study1_task_recording.gif)
-
-Data from the version in this repository were collected in early 2024, with 113 participants completing the task, and results from that version are not reported here.
 
 ## Running the task
 
