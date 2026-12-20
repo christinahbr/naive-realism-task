@@ -24,7 +24,7 @@ This project tests the inhibition of alternatives with reaction times, building 
 
 Each trial starts with a fixation cross and a picture of an ambiguous action. A first word, shown in blue, then appears, and participants press a key to say whether the word is a good or bad description of the picture. A second word, shown in orange, follows, and participants press a key to say whether the second word is a real English word or a nonword. Reaction times and accuracy on the second word measure how easy each meaning is to access. The figure shows the key assignment for half of participants, and the other half used the reverse assignment, with L for good descriptions and real words.
 
-![In the design, the picture either fits or does not fit the first word, and the second word has the same interpretation as the first word (congruent), an alternative interpretation (incongruent), an unrelated word, or a nonword](docs/design.png)
+![In the design, the picture is either relevant or irrelevant to the first word, and the second word has the same interpretation as the first word (congruent), an alternative interpretation (incongruent), an unrelated word, or a nonword](docs/design.png)
 
 Each of the 20 scenes has two pictures. In one picture the first word describes the action, and in the other picture the first word does not apply. The second word is a word with the same interpretation as the first word, a word for an alternative interpretation of the scene, an unrelated word, or a nonword.
 
@@ -67,7 +67,7 @@ Each participant completes one of 12 trial lists, split into nine runs of 10 tri
 
 - `task.psyexp` is the PsychoPy Builder file, `task.js` is the PsychoJS export that runs online, and `task-legacy-browsers.js` is the same export for older browsers.
 - `stims/runs/images/` holds the 20 scene pictures, each with an `-alt` picture that the first word does not describe.
-- `stims/runs/runs_all.csv` lists every trial, and `unique_subset_1.csv` through `unique_subset_12.csv` are the 12 trial lists. In the `condition` column, the first letter is D when the picture fits the first word and I when the picture does not fit, and the second letter marks the second word (D for same interpretation, N for alternative interpretation, I for unrelated, C for nonword).
+- `stims/runs/runs_all.csv` lists every trial, and `unique_subset_1.csv` through `unique_subset_12.csv` are the 12 trial lists. In the `condition` column, the first letter is D for a relevant picture and I for an irrelevant picture, and the second letter marks the second word (D for same interpretation, N for alternative interpretation, I for unrelated, C for nonword).
 - `stims/practice/` and `stims/runs/run_practice.csv` hold the practice trials.
 - `stims/instructions/` holds the instruction screens for each key assignment (`task.js` uses versions A and D), and `stims/counterbalance/` holds the example screens that show which key to press.
 - `docs/` holds the figures in this README and the Study 1 screen recording. The analysis code is not included.
