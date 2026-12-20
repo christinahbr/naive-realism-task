@@ -1,5 +1,8 @@
 /data*
-<<<<<<< HEAD
 analysis.Rmd
 /analysis*
 .Rproj.user
+.RData
+.Rhistory
+*.Rproj
+.DS_Store
