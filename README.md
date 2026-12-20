@@ -24,7 +24,7 @@ This project tests the inhibition of alternatives with reaction times, building 
 
 Each trial starts with a fixation cross and a picture of an ambiguous action. A first word, shown in blue, then appears, and participants press a key to say whether the word is a good or bad description of the picture. A second word, shown in orange, follows, and participants press a key to say whether the second word is a real English word or a nonword. Reaction times and accuracy on the second word measure how easy each meaning is to access.
 
-![In the design, the picture either fits or does not fit the first word, and the second word has the same meaning as the first word, an alternative meaning, an unrelated meaning, or is a nonword](docs/design.png)
+![In the design, the picture either fits or does not fit the first word, and the second word has the same meaning as the first word (congruent), an alternative meaning (incongruent), an unrelated meaning, or is a nonword](docs/design.png)
 
 Each of the 20 scenes has two pictures. In one picture the first word describes the action, and in the other picture the first word does not apply. The second word is a word with the same meaning as the first word, a word for an alternative reading of the scene, an unrelated word, or a nonword.
 
