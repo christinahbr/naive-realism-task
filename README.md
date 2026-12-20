@@ -45,7 +45,7 @@ Critically, the 2024 version manipulates whether the image meaningfully integrat
 whether successful integration of a scene and construal amplifies facilitation of congruent interpretations and inhibition of competing ones. Participants 
 complete a lexical decision task on the target word, enabling reaction-time measures of facilitation and inhibition. By crossing relevance (integration present  vs. absent) with congruence (congruent vs. competitive), the study isolates how initial construal formation shapes downstream processing of alternative interpretations. The code in this repository implements the 2024 version.
 
-## Earlier versions and results
+## Other versions and results
 
 Results from all six studies, including the version in this repository, are on the [results page](docs/results.md).
 
